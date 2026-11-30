@@ -134,4 +134,295 @@
       width: 4px;
       height: 1.35rem;
       background: var(--accent);
-      border-
+      border-radius: 2px;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+    }
+    .card h3 {
+      font-size: 0.95rem;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
+    /* Experience Timeline */
+    .timeline { display: flex; flex-direction: column; gap: 1.75rem; }
+    .role-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+    .role-title { font-size: 1.15rem; font-weight: 600; color: var(--text); }
+    .company { color: var(--accent); font-weight: 500; }
+    .meta { font-size: 0.85rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; }
+    .role-list { margin-top: 0.85rem; padding-left: 1.2rem; color: var(--muted); font-size: 0.95rem; }
+    .role-list li { margin-bottom: 0.45rem; }
+
+    /* Two-Column Grid */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+    .item-title { font-weight: 600; color: var(--text); margin-bottom: 0.25rem; }
+    .item-sub { color: var(--muted); font-size: 0.9rem; }
+
+    /* Footer */
+    footer {
+      padding: 3rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 3.5rem 0 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">jaserali1010<span>.github.io</span></div>
+        <ul class="nav-links">
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="status-pill">
+        <span class="dot"></span>
+        Fremont, CA &bull; 9+ Years in Production Support &amp; DevOps
+      </div>
+      <h1>Jaser Ali Talha Mohammed</h1>
+      <p class="subtitle">Business Analyst at Asurion | DevOps Engineer &amp; 24/7 Production Support</p>
+      <p class="summary">
+        Production Support and DevOps engineer with hands-on experience since 2016 across banking, insurance, and enterprise tech environments in the United States and India. Specialized in 24/7 monitoring of on-premises and AWS cloud infrastructure with Splunk and Dynatrace, major incident bridge leadership (NOC), ServiceNow/Remedy incident management, Python/MySQL log analytics, and CI/CD release support.
+      </p>
+      <div class="cta-group">
+        <a href="mailto:jaseralitalha@gmail.com" class="btn btn-primary">Email Me</a>
+        <a href="https://www.linkedin.com/in/jaser1010" target="_blank" rel="noopener" class="btn">LinkedIn Profile</a>
+        <a href="https://github.com/Jaserali1010" target="_blank" rel="noopener" class="btn">GitHub</a>
+      </div>
+    </section>
+
+    <!-- Technical & Domain Skills -->
+    <section id="skills">
+      <h2>Core Competencies &amp; Tech Stack</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Monitoring &amp; Observability</h3>
+          <div class="tags">
+            <span class="tag">Splunk (SQL Queries)</span>
+            <span class="tag">Dynatrace Dashboards</span>
+            <span class="tag">24/7 Server Health</span>
+            <span class="tag">NOC / Bridge Calls</span>
+            <span class="tag">On-Call / Pager</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Cloud, CI/CD &amp; ITSM</h3>
+          <div class="tags">
+            <span class="tag">AWS</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">CI/CD Pipelines</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">ServiceNow</span>
+            <span class="tag">BMC Remedy</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Scripting &amp; Data</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL / MySQL</span>
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">VS Code (AI-Assisted)</span>
+            <span class="tag">Log Filtering &amp; Reports</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Domain &amp; Methodologies</h3>
+          <div class="tags">
+            <span class="tag">Insurance Operations</span>
+            <span class="tag">Banking Systems</span>
+            <span class="tag">Agile</span>
+            <span class="tag">Release &amp; Patching</span>
+            <span class="tag">Shift Handover Docs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <div class="timeline">
+
+        <div class="card">
+          <div class="role-header">
+            <div>
+              <span class="role-title">Business Analyst</span> &mdash; <span class="company">Asurion</span>
+            </div>
+            <span class="meta">July 2024 &ndash; Present &bull; San Jose, CA</span>
+          </div>
+          <ul class="role-list">
+            <li>Deliver 24/7 production support monitoring across on-premises and AWS servers/applications using Splunk and Dynatrace, managing pager escalations and leading NOC bridge calls during major outages.</li>
+            <li>Write Python scripts and filter MySQL server logs to automate log monitoring, incident analysis, and recurring operational reports.</li>
+            <li>Develop AI-assisted code updates in Python, Java, and JavaScript via VS Code, committing changes to GitHub feature branches for developer review prior to production release.</li>
+            <li>Manage ServiceNow incident workflows, coordinate release/patching activities, support QA/testing environments, and maintain structured shift-handover documentation in an Agile environment.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="role-header">
+            <div>
+              <span class="role-title">DevOps Engineer</span> &mdash; <span class="company">GEICO</span>
+            </div>
+            <span class="meta">February 2021 &ndash; July 2024 &bull; San Francisco, CA</span>
+          </div>
+          <ul class="role-list">
+            <li>Monitored mission-critical insurance production servers (on-prem and AWS) 24/7 with Splunk and Dynatrace; authored SQL-based Splunk queries and custom Dynatrace alerting dashboards.</li>
+            <li>Hosted and coordinated NOC/bridge calls by incident severity level and hosted release and patching deployment bridges.</li>
+            <li>Collaborated with engineering teams on GitHub code updates, Python automation scripts, and Jenkins CI/CD pipelines.</li>
+            <li>Performed weekly production traffic/performance diagnostics, server administration, MySQL log reporting, and Remedy/ServiceNow ticket resolution.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="role-header">
+            <div>
+              <span class="role-title">Systems Engineer</span> &mdash; <span class="company">ICICI Bank</span>
+            </div>
+            <span class="meta">January 2020 &ndash; January 2021 &bull; Hyderabad, India</span>
+          </div>
+          <ul class="role-list">
+            <li>Supported 24/7 banking production infrastructure using Splunk and Dynatrace, responding to real-time alerts, joining major incident NOC bridges, and handling on-call pager rotations.</li>
+            <li>Built Dynatrace dashboards, executed SQL Splunk log searches, and generated daily/weekly server health and incident reports using MySQL and Python.</li>
+            <li>Executed server administrative tasks, release/patching validations, and ServiceNow/Remedy incident lifecycle tracking.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="role-header">
+            <div>
+              <span class="role-title">Software Engineer</span> &mdash; <span class="company">ValueMomentum</span>
+            </div>
+            <span class="meta">October 2016 &ndash; December 2019 &bull; Hyderabad, India</span>
+          </div>
+          <ul class="role-list">
+            <li>Provided 24/7 production application and server monitoring using Splunk and Dynatrace, diagnosing performance degradations and resolving outages under SLA.</li>
+            <li>Automated log filtering and operational reporting with Python and MySQL while maintaining comprehensive shift handover and weekly performance review documentation.</li>
+            <li>Supported Agile release cycles, patching windows, testing environments, and Remedy/ServiceNow incident queues.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education">
+      <h2>Education, Certifications &amp; Honors</h2>
+      <div class="two-col">
+        <div class="card">
+          <h3>Education</h3>
+          <div style="margin-bottom: 1rem;">
+            <div class="item-title">Master of Science in Information Technology</div>
+            <div class="item-sub">University of the Cumberlands &bull; May 2022 &ndash; Dec 2024</div>
+          </div>
+          <div>
+            <div class="item-title">Bachelor of Engineering (B.E.), Electrical Engineering</div>
+            <div class="item-sub">Osmania University, Hyderabad &bull; Aug 2012 &ndash; May 2016</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Certifications, Awards &amp; Languages</h3>
+          <ul class="role-list" style="margin-top: 0;">
+            <li><strong>Certifications:</strong> Cisco Certified Network Associate (CCNA); Employer-Sponsored Insurance Domain Certification</li>
+            <li><strong>Honors:</strong> Employee Excellence Award, Top Ranker, Lead Student Branch Award</li>
+            <li><strong>Languages:</strong> English, Hindi, Urdu, Telugu (Professional/Native); Arabic (Elementary)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <h2>Technical Publications</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <div class="item-title">IoT-Based Controlling of Hybrid Energy System using ESP8266</div>
+          <div class="item-sub">Embedded IoT hardware control and hybrid energy monitoring architecture.</div>
+        </div>
+        <div class="card">
+          <div class="item-title">Embedded Linux &amp; ML-Based Speaker Recognition and Authentication</div>
+          <div class="item-sub">Biometric voice authentication implemented on Embedded Linux using machine learning.</div>
+        </div>
+        <div class="card">
+          <div class="item-title">Autonomous Racing Car</div>
+          <div class="item-sub">Control systems and sensor integration for autonomous vehicle navigation.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="contact-links">
+        <a href="mailto:jaseralitalha@gmail.com">jaseralitalha@gmail.com</a>
+        <a href="tel:+15104023546">(510) 402-3546</a>
+        <a href="https://www.linkedin.com/in/jaser1010" target="_blank" rel="noopener">linkedin.com/in/jaser1010</a>
+        <a href="https://github.com/Jaserali1010" target="_blank" rel="noopener">github.com/Jaserali1010</a>
+      </div>
+      <p>&copy; 2026 Jaser Ali Talha Mohammed &bull; Fremont, California</p>
+    </div>
+  </footer>
+
+</body>
+</html>
